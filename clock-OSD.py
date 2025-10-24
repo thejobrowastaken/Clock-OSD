@@ -8,6 +8,7 @@ def kill():
     quit()
 
 #Variables 
+#raNDOM COMMENT
 
 bgColour='#b0c3e8'
 
